@@ -1,0 +1,198 @@
+.head2 {
+    display: flex;
+    width: 200px;
+    height: 150px;
+    justify-content: space-around;
+    border-radius: 100px 100px 0 0;
+    align-items: center;
+    background-color: #30FF00;
+
+}
+
+.stylec:hover .head2 {
+    animation: width ease-in-out 1.5s infinite;
+}
+
+@keyframes width {
+    from {
+        width: 200px;
+    }
+
+    to {
+        width: 250px;
+    }
+}
+
+.stomach {
+    width: 200px;
+    height: 200px;
+    border-radius: 0 0 40px 40px;
+    background-color: #30FF00;
+}
+
+.stylec:hover .stomach {
+    animation: rotate ease-in-out 1.5s infinite;
+}
+
+@keyframes rotate {
+    from {
+        border-radius: 0 0 50px 50px;
+
+    }
+
+    to {
+        border-radius: 50px 50px 50px 50px;
+        transform: rotate(360deg);
+
+    }
+} 
+
+.lefteye,
+.righteye {
+    border: 2px solid black;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 100px;
+    margin-top: 50px;
+}
+.stylec:hover .lefteye{
+    translate: -20px; 
+}
+.stylec:hover .righteye{
+     translate: -20px; 
+}
+
+.body1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 1%;
+}
+
+.left {
+
+    width: 50px;
+    height: 110px;
+    position: relative;
+    left: 8%;
+    border-radius: 100px 100px 100px 100px;
+    margin-top: 4%;
+    background-color: #30FF00;
+
+}
+
+.stylec:hover .left {
+    animation: left 1.5s ease-in-out infinite;
+}
+
+@keyframes left {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(90deg);
+    }
+}
+
+.right {
+    width: 50px;
+    height: 110px;
+    position: relative;
+    right: 8%;
+    border-radius: 100px 100px 100px 100px;
+    margin-top: 4%;
+    background-color: #30FF00;
+
+}
+
+.stylec:hover .right {
+    animation: right 1.5s ease-in-out infinite;
+}
+
+@keyframes right {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-90deg);
+    }
+}
+
+.bottom {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+
+}
+
+.leftleg {
+    width: 40px;
+    height: 130px;
+    margin: 0 4%;
+    border-radius: 0 0 100px 100px;
+    background-color: #30FF00;
+    margin-top: -5%;
+
+}
+
+.stylec:hover .leftleg {
+    animation: leftleg 1.5s ease-in-out infinite;
+}
+
+@keyframes leftleg {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(25deg);
+    }
+}
+
+.rightleg {
+    width: 40px;
+    height: 130px;
+    margin: 0 5%;
+    border-radius: 0 0 100px 100px;
+    background-color: #30FF00;
+    margin-top: -5%;
+
+}
+
+.stylec:hover .rightleg {
+    animation: rightleg 1.5s ease-in-out infinite;
+}
+
+@keyframes rightleg {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(-25deg);
+    }
+}
+
+.stylec {
+    border: 5px solid black;
+    width: 500px;
+    height: 600px;
+    padding: 40px;
+    background-color: black;
+    background: linear-gradient(to right, #f79d00, #3bce65);
+    border-radius: 100px;
+
+
+
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-size: 50px;
+    margin-top: 0px;
+    color: #fff;
+}
